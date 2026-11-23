@@ -10,13 +10,15 @@ const chars =
 
 const jobs = [
   {
-    src: 'node_modules/@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2',
-    out: 'public/fonts/archivo-subset.woff2',
-    axes: { wght: { min: 400, max: 850 }, wdth: { min: 100, max: 125 } },
+    src: 'node_modules/@fontsource-variable/raleway/files/raleway-latin-wght-normal.woff2',
+    out: 'public/fonts/raleway-subset.woff2',
+    axes: { wght: { min: 400, max: 800 } },
   },
   {
-    src: 'node_modules/@fontsource/libre-caslon-text/files/libre-caslon-text-latin-400-italic.woff2',
-    out: 'public/fonts/libre-caslon-italic-subset.woff2',
+    // Italic is only used for short accent lines (tagline, reviews, motto) at one weight.
+    src: 'node_modules/@fontsource-variable/raleway/files/raleway-latin-wght-italic.woff2',
+    out: 'public/fonts/raleway-italic-subset.woff2',
+    axes: { wght: 500 },
   },
 ];
 

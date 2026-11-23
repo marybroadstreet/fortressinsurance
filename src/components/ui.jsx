@@ -46,11 +46,23 @@ export function Breadcrumbs({ crumbs }) {
   );
 }
 
-/** Inner-page masthead: breadcrumbs, eyebrow, h1, lead text, actions. */
+const HEADER_WIDTHS = [640, 800, 1100, 1600];
+
+/** Inner-page masthead: breadcrumbs, eyebrow, h1, lead text, actions.
+ *  `image` is a hero slide ({ image }) shown as the header photo — the LCP image, so it's preloaded. */
 export function PageHeader({ crumbs, eyebrow, title, lead, children, image }) {
+  const srcSet = image && HEADER_WIDTHS.map((w) => `/images/${image.image}-${w}.webp ${w}w`).join(', ');
   return (
     <header className={`masthead${image ? ' masthead--image' : ''}`}>
-      {image && <div className="masthead__media">{image}</div>}
+      {image && (
+        <>
+          <link rel="preload" as="image" href={`/images/${image.image}-1600.webp`} imageSrcSet={srcSet} imageSizes="100vw" fetchPriority="high" />
+          <div className="masthead__media">
+            {/* Decorative backdrop: the headline beside it already names the coverage */}
+            <Img name={image.image} widths={HEADER_WIDTHS} sizes="100vw" width="1600" height="800" alt="" eager />
+          </div>
+        </>
+      )}
       <div className="container masthead__inner">
         <Breadcrumbs crumbs={crumbs} />
         {eyebrow && <p className="eyebrow eyebrow--light">{eyebrow}</p>}

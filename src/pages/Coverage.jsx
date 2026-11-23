@@ -2,7 +2,7 @@ import Seo from '../components/Seo.jsx';
 import { Icon } from '../components/Icons.jsx';
 import { Img, PageHeader, CtaBand, PortalCard, ExtLink } from '../components/ui.jsx';
 import { SmartForm } from '../components/Forms.jsx';
-import { BUSINESS, PRODUCTS, QUOTES, productByKey } from '../data/site.js';
+import { BUSINESS, PRODUCTS, QUOTES, productByKey, HEADER_IMAGES } from '../data/site.js';
 import { graph, businessNode, websiteNode, webPageNode, breadcrumbNode, serviceNode } from '../data/schema.js';
 
 /* ---------- Product / coverage page ---------- */
@@ -23,14 +23,14 @@ export function ProductPage({ product }) {
           serviceNode({ path: p.path, name: p.name, description: p.description, list: p.list }),
         )}
       />
-      <PageHeader crumbs={crumbs} eyebrow="Coverage" title={p.h1 || p.name} lead={p.summary}>
+      <PageHeader crumbs={crumbs} eyebrow="Coverage" title={p.h1 || p.name} lead={p.summary} image={HEADER_IMAGES[p.path]}>
         <a className="btn btn--light" href={p.quotePath}>Request a Quote <Icon name="arrow" size={18} /></a>
         <a className="btn btn--outline-light" href={BUSINESS.phoneHref}><Icon name="phone" size={18} /> {BUSINESS.phoneDisplay}</a>
       </PageHeader>
 
       <div className="container page-grid">
         <article className="prose">
-          <Img name={p.image} widths={[480, 800]} sizes="(max-width: 900px) 92vw, 720px" width="800" height="800" alt={p.imageAlt} className="prose__figure framed" eager />
+          <Img name={p.image} widths={[480, 800]} sizes="(max-width: 900px) 92vw, 720px" width="800" height="800" alt={p.imageAlt} className="prose__figure framed" eager={!HEADER_IMAGES[p.path]} />
           {p.body.map((b, i) => (typeof b === 'string' ? <p key={i}>{b}</p> : <h2 key={i}>{b.heading}</h2>))}
           {p.list?.length > 0 && (
             <div className="specialties">
@@ -84,7 +84,7 @@ export function QuotePage({ quote }) {
           serviceNode({ path: q.path, name: `${q.name} Insurance`, description }),
         )}
       />
-      <PageHeader crumbs={crumbs} eyebrow="Request a quote" title={q.h1} lead={q.intro} />
+      <PageHeader crumbs={crumbs} eyebrow="Request a quote" title={q.h1} lead={q.intro} image={HEADER_IMAGES[q.path]} />
       <div className="container page-grid">
         <section className="form-panel" aria-labelledby="quote-form-title">
           <h2 id="quote-form-title" className="form-panel__title">Tell us about your {q.form === 'auto' ? 'drivers and vehicles' : 'needs'}</h2>

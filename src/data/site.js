@@ -249,6 +249,28 @@ export const SLIDES = [
     href: '/classic-car-insurance', quote: '/classic-car-insurance' },
 ];
 
+/* Inner-page header photos: each coverage and quote page reuses its home-page slide photo.
+   Pages not listed here (life, pet, renters, flood, umbrella, etc.) keep the plain navy header. */
+const slide = (key) => SLIDES.find((s) => s.key === key);
+export const HEADER_IMAGES = {
+  // coverage pages
+  '/products/homeowners-insurance': slide('home'),
+  '/products/auto-insurance': slide('auto'),
+  '/insurance-solutions/commercial': slide('commercial'),
+  '/products/farm-insurance': slide('farm'),
+  '/products/insurance-your-boat-motorcycle-rv-and-more': slide('boat'),
+  // quote pages
+  '/homeowners-insurance-request-quote': slide('home'),
+  '/form/auto-insurance-quote': slide('auto'),
+  '/commercial-insurance': slide('commercial'),
+  '/farm-insurance': slide('farm'),
+  '/recreational-insurance': slide('boat'),
+  '/boat-insurance': slide('boat'),
+  '/motorcycle-insurance': slide('motorcycle'),
+  '/rv-and-atv-insurance': slide('rv'),
+  '/classic-car-insurance': slide('classic-car'),
+};
+
 /* ---------- Quote request pages (existing URLs kept) ---------- */
 export const QUOTES = [
   { key: 'auto', name: 'Auto', h1: 'Auto Insurance Quote', path: '/form/auto-insurance-quote', form: 'auto', product: 'auto',

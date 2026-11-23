@@ -15,7 +15,7 @@ export default function Document({ path, assets }) {
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="theme-color" content="#0076BD" />
         <meta name="format-detection" content="telephone=no" />
-        <link rel="preload" href="/fonts/archivo-subset.woff2" as="font" type="font/woff2" crossOrigin="" />
+        <link rel="preload" href="/fonts/raleway-subset.woff2" as="font" type="font/woff2" crossOrigin="" />
         {assets.css.map((href) => <link key={href} rel="stylesheet" href={href} />)}
         <script type="module" src={assets.js} fetchPriority="low" />
         <link rel="icon" href="/favicon.ico" sizes="32x32" />
