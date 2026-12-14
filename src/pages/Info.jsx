@@ -19,15 +19,15 @@ export function AboutPage() {
   return (
     <>
       <Seo title={title} description={description} path={path} jsonLd={graph(base(path, title, description, crumbs, 'AboutPage'))} />
-      <PageHeader crumbs={crumbs} eyebrow="Why Fortress" title="About Fortress Insurance Solutions"
+      <PageHeader crumbs={crumbs} eyebrow="Why Fortress Insurance Solutions" title="About Fortress Insurance Solutions"
         lead="We’re not a one-size-fits-all insurance company — we’re a one-client-at-a-time insurance company." />
       <section className="section">
         <div className="container split">
           <div className="split__body prose">
             <h2>Why Fortress Insurance Solutions?</h2>
             <p>Fortress Insurance Solutions is an independent insurance agency that works to protect the things you love the most: your business, home, auto, or farm; your specialty vehicles or “toys”; and, most importantly, your family in the event of your death. Our relationships with the top insurance carriers in the industry mean we can offer you coverage that fits both your needs and your budget.</p>
-            <p>At Fortress, we work hard to get to know you and build a relationship with you, because we believe the more we know about you — what’s most important to you and those you love — the better we can guide you to an insurance solution that fits your needs.</p>
-            <p>Once we have all the information we need, Fortress Insurance agents go to work for you searching for the best coverage we can find. We research all the insurance options available and offer insurance solutions based on you and what or who you need to protect, all at the best price we can find for you.</p>
+            <p>At Fortress Insurance Solutions, we work hard to get to know you and build a relationship with you, because we believe the more we know about you — what’s most important to you and those you love — the better we can guide you to an insurance solution that fits your needs.</p>
+            <p>Once we have all the information we need, Fortress Insurance Solutions agents go to work for you searching for the best coverage we can find. We research all the insurance options available and offer insurance solutions based on you and what or who you need to protect, all at the best price we can find for you.</p>
             <blockquote className="motto">
               <p>“Protecting futures while building relationships.”</p>
               <footer>— Our motto</footer>

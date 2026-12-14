@@ -87,7 +87,7 @@ export default function Home() {
             <Img name="home-agents" widths={[560, 960]} sizes="(max-width: 900px) 92vw, 520px" width="960" height="960" alt="An agent reviewing a policy with a smiling older couple at a table" className="framed" />
           </div>
           <div className="split__body">
-            <p className="eyebrow">About Fortress</p>
+            <p className="eyebrow">About Fortress Insurance Solutions</p>
             <h2 id="about-title" className="section__title">A one-client-at-a-time insurance agency</h2>
             <p className="script-line">Protecting futures, building relationships.</p>
             {ABOUT_TEXT.map((t) => <p key={t.slice(0, 20)}>{t}</p>)}
@@ -188,7 +188,8 @@ export function ContactDetails() {
         <li><Icon name="mail" /><div><span className="contact-list__label">Email</span><a href={`mailto:${BUSINESS.email}`}>{BUSINESS.email}</a></div></li>
         <li><Icon name="pin" /><div><span className="contact-list__label">Mailing address</span><address>{BUSINESS.street}<br />{BUSINESS.city}, {BUSINESS.region} {BUSINESS.postalCode}</address></div></li>
         <li><Icon name="clock" /><div><span className="contact-list__label">Agency hours</span>
-          <dl className="hours">{BUSINESS.hoursDisplay.map(([d, h]) => <div key={d}><dt>{d}</dt><dd>{h}</dd></div>)}</dl></div></li>
+          <dl className="hours">{BUSINESS.hoursDisplay.map(([d, h]) => <div key={d}><dt>{d}</dt><dd>{h}</dd></div>)}</dl>
+          <p className="hours-note">{BUSINESS.hoursNote}</p></div></li>
       </ul>
       <ExtLink href={BUSINESS.mapUrl} className="map-link">
         <img src="/images/map-343.webp" width="343" height="200" alt="Map showing our office on Lafayette Avenue in Camden, SC" loading="lazy" />

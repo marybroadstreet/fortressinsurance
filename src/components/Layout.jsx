@@ -221,6 +221,7 @@ export function Footer() {
           <dl className="footer__hours">
             {BUSINESS.hoursDisplay.map(([d, h]) => (<div key={d}><dt>{d}</dt><dd>{h}</dd></div>))}
           </dl>
+          <p className="hours-note hours-note--dark">{BUSINESS.hoursNote}</p>
         </div>
       </div>
       <div className="footer__bottom">

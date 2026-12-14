@@ -150,6 +150,20 @@ main:focus { outline: none; }
   position: absolute; left: 0; right: 0; bottom: -1px; height: 14px; z-index: 2; pointer-events: none;
   background: repeating-linear-gradient(90deg, var(--white) 0 34px, transparent 34px 56px);
 }
+/* Section tops: each section's own color rises into the one above as castle teeth
+   (same 34px tooth / 22px gap rhythm as the page headers). --bg is the section's color,
+   --prev the color of the section before it; where they match the edge is invisible. */
+.section, .cta-band { --bg: var(--white); --prev: var(--white); }
+.section--paper { --bg: var(--paper); }
+.section--ink { --bg: var(--ink); }
+.cta-band { --bg: var(--blue); }
+.section--paper + .section, .section--paper + .cta-band { --prev: var(--paper); }
+.section--ink + .section, .section--ink + .cta-band { --prev: var(--ink); }
+.cta-band + .section { --prev: var(--blue); }
+.section::before, .cta-band::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 14px; z-index: 1; pointer-events: none;
+  background: repeating-linear-gradient(90deg, var(--bg) 0 34px, var(--prev) 34px 56px);
+}
 .battlements--top { position: static; height: 14px; background: repeating-linear-gradient(90deg, var(--ink) 0 34px, transparent 34px 56px); }
 
 /* ==========================================================================
@@ -381,6 +395,8 @@ main:focus { outline: none; }
 .hours div { display: flex; justify-content: space-between; gap: 1rem; }
 .hours dt { font-weight: 600; }
 .hours dd { margin: 0; color: var(--muted); }
+.hours-note { margin: .4rem 0 0; font-size: .88rem; font-style: italic; color: var(--muted); }
+.hours-note--dark { color: #c8d0d7; }
 .map-link { display: block; position: relative; border-radius: var(--radius-sm); overflow: hidden; border: 1px solid var(--line); text-decoration: none; }
 .map-link img { width: 100%; }
 .map-link__label { position: absolute; left: .75rem; bottom: .75rem; display: inline-flex; align-items: center; gap: .35rem; background: var(--white); color: var(--ink); padding: .4rem .8rem; border-radius: 999px; font-weight: 700; font-size: .9rem; box-shadow: var(--shadow-sm); }

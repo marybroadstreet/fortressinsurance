@@ -18,6 +18,7 @@ export const BUSINESS = {
     ['Monday – Friday', '9:00 AM – 5:00 PM'],
     ['Saturday & Sunday', 'Closed'],
   ],
+  hoursNote: 'Holiday Hours May Vary',
   geo: { lat: 34.2480775, lng: -80.6099676 },
   mapUrl: 'https://g.page/fortress-insurance-solutions?share',
   portalUrl: 'https://customerservice.agentinsure.com/EzlynxCustomerService/fortressinssol/Account/LogIn',
@@ -38,7 +39,7 @@ export const PRODUCTS = [
     icon: 'auto',
     image: 'product-auto',
     imageAlt: 'A smiling driver buckled in behind the wheel',
-    title: 'Auto Insurance in Camden, SC | Fortress Insurance',
+    title: 'Auto Insurance in Camden, SC | Fortress Insurance Solutions',
     description:
       'Auto insurance in Camden, SC from an independent agency. We compare many carriers to tailor car, truck, SUV and business auto coverage at a good price.',
     summary:
@@ -46,8 +47,8 @@ export const PRODUCTS = [
     body: [
       'As an independent agency, Fortress Insurance Solutions has access to many different insurance carriers so that we can tailor the right protection plan for your unique auto insurance needs. Whether you live in your car because it’s your mobile office and kid taxi cab, or you bring your most prized possession out of the garage for a Sunday drive, Fortress Insurance Solutions has you covered!',
       'Your car, truck, or SUV is more than just your transportation from place to place. Many of us spend excessive time in our vehicles doing business, traveling for work and pleasure, or carting kids from one activity to another. And let’s admit it, we love our ride! Protect one of the most important parts of your life with auto insurance from Fortress Insurance Solutions.',
-      'While protecting your own property may be your priority before an accident, there’s more to auto insurance than replacing or repairing your car, truck, or SUV. A good auto insurance policy also protects you if you cause an accident. Don’t risk losing everything you’ve worked for in a lawsuit because you caused an auto accident. If you are faulted in an accident, a good auto insurance policy will pay for your medical bills and the other driver’s medical bills. It will also pay for other expenses like a rental car and any repairs to the other driver’s car. Fortress Insurance understands the risks of vehicle ownership and will help you find the right amount of insurance to protect you.',
-      { heading: 'Why Fortress?' },
+      'While protecting your own property may be your priority before an accident, there’s more to auto insurance than replacing or repairing your car, truck, or SUV. A good auto insurance policy also protects you if you cause an accident. Don’t risk losing everything you’ve worked for in a lawsuit because you caused an auto accident. If you are faulted in an accident, a good auto insurance policy will pay for your medical bills and the other driver’s medical bills. It will also pay for other expenses like a rental car and any repairs to the other driver’s car. Fortress Insurance Solutions understands the risks of vehicle ownership and will help you find the right amount of insurance to protect you.',
+      { heading: 'Why Fortress Insurance Solutions?' },
       'Fortress Insurance Solutions works hard to form relationships with the top auto insurance carriers in the industry for YOU. We’re not a one size fits all company, but a company that works to find YOU the auto insurance which best fits your needs and budget — good auto insurance at a good price.',
     ],
     listTitle: 'We specialize in auto insurance including:',
@@ -62,9 +63,9 @@ export const PRODUCTS = [
     icon: 'home',
     image: 'product-home',
     imageAlt: 'A two-story family home at dusk with a green front lawn',
-    title: 'Homeowners Insurance in Camden, SC | Fortress Insurance',
+    title: 'Homeowners Insurance, Camden SC | Fortress Insurance Solutions',
     description:
-      'Homeowners insurance tailored to your home. Fortress Insurance compares carriers, covers replacement value, and helps you choose the right liability protection.',
+      'Homeowners insurance tailored to your home. Fortress Insurance Solutions compares carriers, covers replacement value, and helps you choose the right liability.',
     summary:
       'Did you know, on average, a home is the most expensive purchase most Americans make in their lifetime? We have access to many homeowners insurance carriers to provide the right protection for your unique needs.',
     body: [
@@ -72,7 +73,7 @@ export const PRODUCTS = [
       'At Fortress Insurance Solutions, we make sure your homeowner’s policy covers your home’s replacement value in the event of damage or the total loss of your home. It can be difficult to understand the difference between the replacement value and your home’s market value. The market value of your home is what another buyer is willing to pay for it. The replacement value is what it will actually cost to rebuild or restore your home to its condition before the loss or damage occurred. Replacement value can be higher than market value due to many factors such as the cost of building materials and labor.',
       { heading: 'Personal Liability' },
       'One of the most important protections offered in your homeowner’s insurance is personal liability coverage. This coverage protects you and your loved ones against lawsuits for injury or property damage you may cause to another person away from home. It also pays for injuries or damages to another person or their property caused by your pets. In addition, personal liability protection pays for the cost of defending you or your loved ones in court should a lawsuit be filed against you. There is no deductible for personal liability claims before the policy begins paying in the event of a claim.',
-      'It’s very important to buy enough personal liability coverage to protect your hard-won assets like your home, business, investments, and retirement accounts. At Fortress, we assess your risk and recommend the right amount of personal liability coverage needed. If you own property or have investment accounts (including retirement savings) worth a great deal more than the amount your personal liability will pay, we recommend an umbrella policy to protect you against losing what you’ve worked so hard to build.',
+      'It’s very important to buy enough personal liability coverage to protect your hard-won assets like your home, business, investments, and retirement accounts. At Fortress Insurance Solutions, we assess your risk and recommend the right amount of personal liability coverage needed. If you own property or have investment accounts (including retirement savings) worth a great deal more than the amount your personal liability will pay, we recommend an umbrella policy to protect you against losing what you’ve worked so hard to build.',
       { heading: 'Valuables & Guests' },
       'Other important things to consider when purchasing homeowner’s insurance are the valuables in your home and possible injury to guests visiting your home. Protect the valuables in your home, such as jewelry, computer equipment, and antiques, from theft or damage. Your homeowner’s insurance also protects you financially if a guest is injured in your home, or if you own a pool, hot tub, trampoline, or anything else where guests could be hurt.',
       'Keep in mind that if you don’t have insurance to pay for these types of losses, very often you end up having to sell what you own or taking money out of investment or retirement accounts to pay if you are found at fault.',
@@ -90,9 +91,9 @@ export const PRODUCTS = [
     icon: 'recreational',
     image: 'product-recreational',
     imageAlt: 'A family enjoying a day out on their boat',
-    title: 'Boat, Motorcycle & RV Insurance | Fortress Insurance',
+    title: 'Boat, Motorcycle & RV Insurance | Fortress Insurance Solutions',
     description:
-      'Specialty vehicle insurance for boats, motorcycles, RVs, ATVs, campers and horse trailers. Protect your toys, your passengers and your friends with Fortress.',
+      'Insurance for boats, motorcycles, RVs, ATVs, campers and horse trailers. Protect your toys, passengers and friends with Fortress Insurance Solutions.',
     summary:
       'You work hard so you can play hard! If your fun involves “toys” like a boat, motorcycle, RV, or other specialty vehicles, we have the coverage you need.',
     body: [
@@ -113,7 +114,7 @@ export const PRODUCTS = [
     icon: 'farm',
     image: 'product-farm',
     imageAlt: 'A horse standing at a white wooden rail fence',
-    title: 'Farm Insurance in South Carolina | Fortress Insurance',
+    title: 'Farm Insurance in South Carolina | Fortress Insurance Solutions',
     description:
       'Farm insurance for hobby farms, family ranches and commercial agriculture. Protect livestock, equipment, barns and structures with Fortress Insurance Solutions.',
     summary:
@@ -121,7 +122,7 @@ export const PRODUCTS = [
     body: [
       'Whether you live on a farm or own a hobby farm, family ranch, or manage commercial agriculture, Fortress Insurance Solutions has the farm insurance you need. Protect the livestock, equipment, and structures that keep your farm running. At Fortress Insurance Solutions, we work with you to assess your risk and find you the best policy to protect YOU.',
       'Farmers know nothing is more frustrating, time-consuming, or costly than catastrophic damage to the farm equipment that helps them make a living or enjoy the living they have made. When damages occur, you want the right coverage to replace your equipment and a claims service that will not leave you waiting for days or weeks. We can even help protect you against damage to your farm due to flood, fire, wind, or hurricanes — losses that can be devastating to an agri-business or homestead farm. Fortress Insurance Solutions is here to give you peace of mind before a loss and stellar customer service after a loss.',
-      'At Fortress Insurance, we understand the unique needs of farmers, horsemen, and hobby farmers. Our rural farm upbringing and current hobbies include time spent outdoors showing and competing with our horses. You can trust Fortress Insurance Solutions with your agri-insurance needs.',
+      'At Fortress Insurance Solutions, we understand the unique needs of farmers, horsemen, and hobby farmers. Our rural farm upbringing and current hobbies include time spent outdoors showing and competing with our horses. You can trust Fortress Insurance Solutions with your agri-insurance needs.',
     ],
     listTitle: 'We specialize in farm insurance:',
     list: ['Property', 'Barns, Stables, Grain Bins, Milk Parlours', 'Tractors, Combines, Backhoes & other farm equipment', 'Livestock', 'Farm Umbrella', 'Farm & Agri-businesses'],
@@ -135,9 +136,9 @@ export const PRODUCTS = [
     icon: 'commercial',
     image: 'product-commercial',
     imageAlt: 'A café owner holding a tablet in the doorway of her restaurant',
-    title: 'Commercial Insurance in Camden, SC | Fortress Insurance',
+    title: 'Commercial Insurance, Camden SC | Fortress Insurance Solutions',
     description:
-      'Business insurance built around your company: general liability, commercial auto, workers’ comp, business owners packages and more from Fortress Insurance.',
+      'Business insurance built around your company: general liability, commercial auto, workers’ comp, business owners packages and more from Fortress Insurance Solutions.',
     summary:
       'You’ve worked your whole life building a business. Commercial insurance protects your people, your property, and your business operations.',
     body: [
@@ -163,7 +164,7 @@ export const PRODUCTS = [
     icon: 'life',
     image: 'product-life',
     imageAlt: 'A smiling mom and dad, each carrying one of their children on their back',
-    title: 'Life Insurance in Camden, SC | Fortress Insurance',
+    title: 'Life Insurance in Camden, SC | Fortress Insurance Solutions',
     description:
       'Term and permanent life insurance tailored to your family’s needs and budget. Fortress Insurance Solutions guides you to the right coverage with personal service.',
     summary:
@@ -185,16 +186,16 @@ export const PRODUCTS = [
     icon: 'pet',
     image: 'product-pet',
     imageAlt: 'A woman sitting with a small dog on her lap',
-    title: 'Pet Insurance for Dogs & Cats | Fortress Insurance',
+    title: 'Pet Insurance for Dogs & Cats | Fortress Insurance Solutions',
     description:
-      'Pet insurance that fits your budget. Fortress Insurance compares accident-and-illness and accident-only plans so surprise vet bills never stand in the way of care.',
+      'Pet insurance that fits your budget. Fortress Insurance Solutions compares accident-and-illness and accident-only plans so vet bills never stand in the way of care.',
     summary:
-      'You treat your pet like family. At Fortress Insurance, we believe you should protect your pet like family, too.',
+      'You treat your pet like family. At Fortress Insurance Solutions, we believe you should protect your pet like family, too.',
     body: [
-      'You treat your pet like family. At Fortress Insurance, we believe you should protect your pet like family, too. Out of pocket vet expenses are rarely planned for and are often costly, making an already stressful event even more difficult. With pet insurance from Fortress Insurance, you can trust that your whole family is protected — even the furry members!',
+      'You treat your pet like family. At Fortress Insurance Solutions, we believe you should protect your pet like family, too. Out of pocket vet expenses are rarely planned for and are often costly, making an already stressful event even more difficult. With pet insurance from Fortress Insurance Solutions, you can trust that your whole family is protected — even the furry members!',
       'Rather than pay out of pocket for costly veterinarian bills when they arise suddenly, many pet owners are choosing to pay a monthly rate that fits their budget. By doing so, you can ensure that when those surprise vet bills come up, you are able to afford the care that your pet deserves.',
-      'There are several insurance options for pet owners to consider. Accident and illness policies cover treatment for pets in case of emergency procedures in addition to regular illnesses and prescription medication for your animal. In contrast, accident-only policies only cover treatment in case of emergency incidents for your pet. At Fortress Insurance, we will discuss your pet’s needs and your budget in order to find the plan that works best for your family.',
-      'It’s no surprise that the cost of veterinary care is expensive. That’s why Fortress Insurance is proud to assist pet parents in affording the care that their pets deserve. Let us help you give your pet the care they deserve.',
+      'There are several insurance options for pet owners to consider. Accident and illness policies cover treatment for pets in case of emergency procedures in addition to regular illnesses and prescription medication for your animal. In contrast, accident-only policies only cover treatment in case of emergency incidents for your pet. At Fortress Insurance Solutions, we will discuss your pet’s needs and your budget in order to find the plan that works best for your family.',
+      'It’s no surprise that the cost of veterinary care is expensive. That’s why Fortress Insurance Solutions is proud to assist pet parents in affording the care that their pets deserve. Let us help you give your pet the care they deserve.',
     ],
     listTitle: 'Plan types we compare:',
     list: ['Accident & illness', 'Accident only'],
@@ -375,10 +376,10 @@ export const FAQS = [
     a: 'Select “Client Portal” at the top of any page. It opens our secure customer service portal, where you can sign in to view your policy information. If you need help getting access, call us at (803) 272-4585.' },
   { q: 'What is an independent insurance agency?',
     a: 'An independent agency like Fortress Insurance Solutions works with many different insurance carriers rather than just one. That lets us compare options and tailor coverage to your needs and your budget.' },
-  { q: 'What types of insurance does Fortress offer?',
+  { q: 'What types of insurance does Fortress Insurance Solutions offer?',
     a: 'We offer auto, homeowners, renter’s, farm, commercial, life, pet, flood, liability umbrella, classic car, and recreational coverage for boats, motorcycles, RVs and ATVs, plus travel insurance through our partner.' },
   { q: 'Where is your office and when are you open?',
-    a: 'Our office is at 708 Lafayette Avenue, Suite 2, in Camden, SC 29020. We’re open Monday through Friday from 9 AM to 5 PM, and closed Saturday and Sunday.' },
+    a: 'Our office is at 708 Lafayette Avenue, Suite 2, in Camden, SC 29020. We’re open Monday through Friday from 9 AM to 5 PM, and closed Saturday and Sunday. Holiday hours may vary.' },
   { q: 'How do I get a quote?',
     a: 'Choose “Get a Quote” and pick the type of coverage you need, call us at (803) 272-4585, or send us a message. We’ll shop our carriers and follow up with options.' },
 ];
